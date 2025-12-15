@@ -32,7 +32,7 @@ app.delete("/users/:id", (req, res) => {
   res.send(`User with id ${req.params.id} deleted`);
 });
 
-app.use("*", (req, res) => {
+app.use((req, res) => {
   res.send("Route not found");
 });
 
